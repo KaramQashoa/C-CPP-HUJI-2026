@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/karamqashoa/Desktop/C/weak_1/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/weak_1.dir/main.c.o -c /Users/karamqashoa/Desktop/C/weak_1/main.c",
+  "file": "/Users/karamqashoa/Desktop/C/weak_1/main.c",
+  "output": "/Users/karamqashoa/Desktop/C/weak_1/cmake-build-debug/CMakeFiles/weak_1.dir/main.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/weak_1/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/weak_1.dir/cipher.c.o -c /Users/karamqashoa/Desktop/C/weak_1/cipher.c",
+  "file": "/Users/karamqashoa/Desktop/C/weak_1/cipher.c",
+  "output": "/Users/karamqashoa/Desktop/C/weak_1/cmake-build-debug/CMakeFiles/weak_1.dir/cipher.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/weak_1/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/weak_1.dir/tests.c.o -c /Users/karamqashoa/Desktop/C/weak_1/tests.c",
+  "file": "/Users/karamqashoa/Desktop/C/weak_1/tests.c",
+  "output": "/Users/karamqashoa/Desktop/C/weak_1/cmake-build-debug/CMakeFiles/weak_1.dir/tests.c.o"
+}
+]

@@ -1,0 +1,3 @@
+/Users/karamqashoa/Desktop/C/weak_1/cmake-build-debug/CMakeFiles/weak_1.dir
+/Users/karamqashoa/Desktop/C/weak_1/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/karamqashoa/Desktop/C/weak_1/cmake-build-debug/CMakeFiles/rebuild_cache.dir
