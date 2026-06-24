@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/karamqashoa/Desktop/C/weak_2/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/weak_2.dir/main.c.o -c /Users/karamqashoa/Desktop/C/weak_2/main.c",
+  "file": "/Users/karamqashoa/Desktop/C/weak_2/main.c",
+  "output": "/Users/karamqashoa/Desktop/C/weak_2/cmake-build-debug/CMakeFiles/weak_2.dir/main.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/weak_2/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/weak_2.dir/sort_bus_lines.c.o -c /Users/karamqashoa/Desktop/C/weak_2/sort_bus_lines.c",
+  "file": "/Users/karamqashoa/Desktop/C/weak_2/sort_bus_lines.c",
+  "output": "/Users/karamqashoa/Desktop/C/weak_2/cmake-build-debug/CMakeFiles/weak_2.dir/sort_bus_lines.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/weak_2/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/weak_2.dir/test_bus_lines.c.o -c /Users/karamqashoa/Desktop/C/weak_2/test_bus_lines.c",
+  "file": "/Users/karamqashoa/Desktop/C/weak_2/test_bus_lines.c",
+  "output": "/Users/karamqashoa/Desktop/C/weak_2/cmake-build-debug/CMakeFiles/weak_2.dir/test_bus_lines.c.o"
+}
+]
