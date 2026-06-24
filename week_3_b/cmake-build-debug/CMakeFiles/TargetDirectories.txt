@@ -1,0 +1,4 @@
+/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/tweets_generator.dir
+/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/snakes_and_ladders.dir
+/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/rebuild_cache.dir

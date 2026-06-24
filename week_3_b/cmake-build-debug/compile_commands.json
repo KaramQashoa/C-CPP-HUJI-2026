@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/tweets_generator.dir/tweets_generator.c.o -c /Users/karamqashoa/Desktop/C/week_3_b/tweets_generator.c",
+  "file": "/Users/karamqashoa/Desktop/C/week_3_b/tweets_generator.c",
+  "output": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/tweets_generator.dir/tweets_generator.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/tweets_generator.dir/markov_chain.c.o -c /Users/karamqashoa/Desktop/C/week_3_b/markov_chain.c",
+  "file": "/Users/karamqashoa/Desktop/C/week_3_b/markov_chain.c",
+  "output": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/tweets_generator.dir/markov_chain.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/tweets_generator.dir/linked_list.c.o -c /Users/karamqashoa/Desktop/C/week_3_b/linked_list.c",
+  "file": "/Users/karamqashoa/Desktop/C/week_3_b/linked_list.c",
+  "output": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/tweets_generator.dir/linked_list.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/snakes_and_ladders.dir/snakes_and_ladders.c.o -c /Users/karamqashoa/Desktop/C/week_3_b/snakes_and_ladders.c",
+  "file": "/Users/karamqashoa/Desktop/C/week_3_b/snakes_and_ladders.c",
+  "output": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/snakes_and_ladders.dir/snakes_and_ladders.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/snakes_and_ladders.dir/markov_chain.c.o -c /Users/karamqashoa/Desktop/C/week_3_b/markov_chain.c",
+  "file": "/Users/karamqashoa/Desktop/C/week_3_b/markov_chain.c",
+  "output": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/snakes_and_ladders.dir/markov_chain.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/snakes_and_ladders.dir/linked_list.c.o -c /Users/karamqashoa/Desktop/C/week_3_b/linked_list.c",
+  "file": "/Users/karamqashoa/Desktop/C/week_3_b/linked_list.c",
+  "output": "/Users/karamqashoa/Desktop/C/week_3_b/cmake-build-debug/CMakeFiles/snakes_and_ladders.dir/linked_list.c.o"
+}
+]
