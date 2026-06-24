@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/karamqashoa/Desktop/C/weak_3/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/weak_3.dir/tweets_generator.c.o -c /Users/karamqashoa/Desktop/C/weak_3/tweets_generator.c",
+  "file": "/Users/karamqashoa/Desktop/C/weak_3/tweets_generator.c",
+  "output": "/Users/karamqashoa/Desktop/C/weak_3/cmake-build-debug/CMakeFiles/weak_3.dir/tweets_generator.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/weak_3/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/weak_3.dir/linked_list.c.o -c /Users/karamqashoa/Desktop/C/weak_3/linked_list.c",
+  "file": "/Users/karamqashoa/Desktop/C/weak_3/linked_list.c",
+  "output": "/Users/karamqashoa/Desktop/C/weak_3/cmake-build-debug/CMakeFiles/weak_3.dir/linked_list.c.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/weak_3/cmake-build-debug",
+  "command": "/usr/bin/cc  -fsanitize=address -g -g -std=gnu99 -arch arm64 -fcolor-diagnostics -o CMakeFiles/weak_3.dir/markov_chain.c.o -c /Users/karamqashoa/Desktop/C/weak_3/markov_chain.c",
+  "file": "/Users/karamqashoa/Desktop/C/weak_3/markov_chain.c",
+  "output": "/Users/karamqashoa/Desktop/C/weak_3/cmake-build-debug/CMakeFiles/weak_3.dir/markov_chain.c.o"
+}
+]
