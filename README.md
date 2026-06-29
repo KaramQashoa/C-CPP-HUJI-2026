@@ -7,7 +7,12 @@ This repository serves as a personal archive for all the assignments, exercises,
 ## 📂 Repository Structure
 
 *   **`weak_1/`**: First assignment - Basic C programming and Ciphers implementation.
-*   *(More assignments will be added as the course progresses)*
+*   **`week_2/`**: Second assignment - [Insert topic here, e.g., Pointers and Structs in C]
+*   **`week_3/`**: Third assignment - [Insert topic here, e.g., Introduction to C++ and OOP]
+*   **`week_3_b/`**: [Insert topic here, e.g., Advanced OOP Concepts / Mid-project exercises]
+*   **`week_4/`**: Fourth assignment - Dynamic Memory Management, Classes, and the Rule of Three in C++.
+*   **`week_5/`**: Fifth assignment - Movie Recommendation System (Content-Based & Collaborative Filtering) using C++ STL and Smart Pointers.
+
 
 ## 🛠️ Technologies & Tools
 
