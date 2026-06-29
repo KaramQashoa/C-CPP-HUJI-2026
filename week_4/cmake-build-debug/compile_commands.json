@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_4.dir/main.cpp.o -c /Users/karamqashoa/Desktop/C/week_4/main.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_4/main.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug/CMakeFiles/week_4.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_4.dir/Matrix.cpp.o -c /Users/karamqashoa/Desktop/C/week_4/Matrix.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_4/Matrix.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug/CMakeFiles/week_4.dir/Matrix.cpp.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_4.dir/Activation.cpp.o -c /Users/karamqashoa/Desktop/C/week_4/Activation.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_4/Activation.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug/CMakeFiles/week_4.dir/Activation.cpp.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_4.dir/Dense.cpp.o -c /Users/karamqashoa/Desktop/C/week_4/Dense.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_4/Dense.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug/CMakeFiles/week_4.dir/Dense.cpp.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_4.dir/MlpNetwork.cpp.o -c /Users/karamqashoa/Desktop/C/week_4/MlpNetwork.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_4/MlpNetwork.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_4/cmake-build-debug/CMakeFiles/week_4.dir/MlpNetwork.cpp.o"
+}
+]
