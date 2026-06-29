@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_5.dir/main.cpp.o -c /Users/karamqashoa/Desktop/C/week_5/main.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_5/main.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug/CMakeFiles/week_5.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_5.dir/Movie.cpp.o -c /Users/karamqashoa/Desktop/C/week_5/Movie.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_5/Movie.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug/CMakeFiles/week_5.dir/Movie.cpp.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_5.dir/User.cpp.o -c /Users/karamqashoa/Desktop/C/week_5/User.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_5/User.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug/CMakeFiles/week_5.dir/User.cpp.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_5.dir/RecommendationSystem.cpp.o -c /Users/karamqashoa/Desktop/C/week_5/RecommendationSystem.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_5/RecommendationSystem.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug/CMakeFiles/week_5.dir/RecommendationSystem.cpp.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_5.dir/RecommendationSystemLoader.cpp.o -c /Users/karamqashoa/Desktop/C/week_5/RecommendationSystemLoader.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_5/RecommendationSystemLoader.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug/CMakeFiles/week_5.dir/RecommendationSystemLoader.cpp.o"
+},
+{
+  "directory": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug",
+  "command": "/usr/bin/c++  -fsanitize=address -g -g -std=gnu++20 -arch arm64 -fcolor-diagnostics -o CMakeFiles/week_5.dir/UsersLoader.cpp.o -c /Users/karamqashoa/Desktop/C/week_5/UsersLoader.cpp",
+  "file": "/Users/karamqashoa/Desktop/C/week_5/UsersLoader.cpp",
+  "output": "/Users/karamqashoa/Desktop/C/week_5/cmake-build-debug/CMakeFiles/week_5.dir/UsersLoader.cpp.o"
+}
+]
